@@ -8,6 +8,7 @@ We welcome resources that genuinely help practitioners build, measure, or run ag
 - Tool use and environment design
 - Trajectory evals, grading, and agent observability
 - Long horizon agents
+- Reinforcement learning loops and self-evolving agents (curricula, rollouts, reflection, and harnesses that update their own policies, memory, or tools)
 - Case studies and reference implementations
 
 Surface-level AI news, model announcements, or general agent-framework promotion are usually out of scope unless the piece delivers concrete, harness-level substance.

@@ -101,6 +101,7 @@ This survey organizes harness resources along five component axes plus one cross
 - [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise) - Anthropic on how runtime configuration can move coding benchmark scores by more than many leaderboard gaps.
 - [Evaluating Deep Agents: Our Learnings](https://blog.langchain.com/evaluating-deep-agents-our-learnings/) - LangChain's practical breakdown of single-step, full-run, and multi-turn eval design for stateful agents.
 - [Improving Deep Agents with harness engineering](https://blog.langchain.com/improving-deep-agents-with-harness-engineering/) - LangChain's evidence that harness changes alone can significantly improve benchmark performance.
+- [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850) - Closes the harness-evolution loop with three observability pillars (file-level component substrate, layered trajectory-distilled evidence, and a change manifest whose self-declared predictions are verified against next-round task deltas), lifting Terminal-Bench 2 pass@1 from 69.7% to 77.0% and producing a frozen harness that transfers across benchmarks and model families.
 
 ## 6. Benchmarks
 

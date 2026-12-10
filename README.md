@@ -164,6 +164,8 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [skills.sh](https://skills.sh) - A community marketplace for discovering, sharing, and installing reusable AI agent skills across runtimes like Claude Code and OpenClaw, making harness capabilities portable and composable.
 - [Uni-CLI](https://github.com/olo-dot-io/Uni-CLI) - Universal CLI hub connecting agents to 134 sites and desktop apps via 711 declarative YAML pipelines. Ships an 8-phase Karpathy-style self-repair loop, eval harness with a starter catalog, per-call cost ledger, hardcoded sensitive-path deny list, and `unicli mcp serve` that auto-registers one MCP tool per adapter. ~80 tokens per invocation.
 
+- [Operator Harness](https://github.com/cainky/operator-harness) - A local coding-agent runtime with command policies, Docker execution, budget limits, and hash-chained JSONL logs for inspecting and verifying agent runs.
+
 ## Contributing
 
 Contributions are welcome. Please prefer resources that are:
